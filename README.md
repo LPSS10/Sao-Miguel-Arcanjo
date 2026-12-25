@@ -2,7 +2,7 @@
 
 Um espaço de recolhimento e devoção católica dedicado a São Miguel Arcanjo, desenvolvido em React com Vite, reunindo orações filtráveis, referências nas Sagradas Escrituras, elementos visuais litúrgicos em SVG e registo de intenções pessoais.
 
-[![Acessar Demonstração](https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-Abrir%20Portal-c5a059?style=for-the-badge&logo=githubpages&logoColor=white)](https://lpss10.github.io/S-o-Miguel-Arcanjo/)
+[![Acessar Demonstração](https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-Abrir%20Portal-c5a059?style=for-the-badge&logo=githubpages&logoColor=white)](https://lpss10.github.io/Sao-Miguel-Arcanjo/)
 
 ## 📸 Prévia do Portal
 
